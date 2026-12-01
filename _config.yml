@@ -1,0 +1,6 @@
+title: "Browser Use Guide: How AI Browser Agents Work, How to Build One, and Which Tools to Pick"
+description: "Browser use guide: how AI browser agents work and how to build one, with a tested reference agent in Python, browser-use, Stagehand, Playwright MCP, Skyvern and computer use APIs compared, plus prompt injection and safety notes."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap

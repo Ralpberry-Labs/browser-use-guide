@@ -1,0 +1,5 @@
+{
+  "description": "Browser use guide: how AI browser agents work and how to build one, with a tested reference agent in Python, browser-use, Stagehand, Playwright MCP, Skyvern and computer use APIs compared, plus prompt injection and safety notes.",
+  "topics": ["browser-use", "browser-agent", "ai-agents", "computer-use", "web-automation", "playwright", "llm", "agentic-ai", "web-agents", "prompt-injection", "mcp", "python", "stagehand"],
+  "pages": true
+}
