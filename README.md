@@ -209,6 +209,9 @@ Running many headless browsers reliably (proxies, sessions, recordings, captcha 
 | [Browserless](https://www.browserless.io) | Headless browsers in Docker or their cloud; [repo](https://github.com/browserless/browserless) (free for non-commercial use, commercial license otherwise) |
 | [Hyperbrowser](https://www.hyperbrowser.ai) | Hosted browsers and agent APIs |
 | [Anchor Browser](https://anchorbrowser.io) | Hosted browsers for agents |
+| [Cloudbrowser](https://cloudbrowser.tv/docs/browsers) | Commercial hosted Chrome desktops with CDP and Live View; saved browser profiles support pause/resume and fork from a paused source |
+
+For stateful workloads, distinguish a live session from a saved browser profile: reconnecting to a still-running browser is not the same as restarting Chrome from persisted profile data. A saved profile does not guarantee that website logins remain valid or that in-memory page state survives. Check the provider's lifecycle and cleanup rules.
 
 Self-hosting alternative: Playwright with Chromium in Docker on your own servers. Cheaper at scale, more maintenance.
 
